@@ -1,0 +1,5 @@
+- Nama lengkap: Ahmad rizal fadeli
+- NPM: 2313020085
+- Hobi: sepakbola, ngoding, membaca
+- Bahasa pemrograman yang ingin dipelajari: js, python
+- Target karier di bidang teknolog: data analis
